@@ -3,14 +3,17 @@ import { NgModule } from '@angular/core';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './component/index';
+import { BoardPageComponent, NavBarComponent } from './component/index';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    BoardPageComponent,
+    NavBarComponent,
   ],
   imports: [
+    AppRoutingModule,
     BrowserModule,
-    AppRoutingModule
   ],
   providers: [],
   bootstrap: [AppComponent]
