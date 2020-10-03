@@ -1,7 +1,7 @@
+@import '../../../styles.scss';
+
 .board {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
+  @extend .flex-column;
 
   // Override automatic minimum size
   min-width: 0;
@@ -19,13 +19,11 @@
   }
 
   .board-wrapper {
-    display: flex;
-    flex-grow: 1;
+    @extend .flex-container;
     overflow-x: auto;
 
     .board-columns {
-      display: flex;
-      flex-grow: 1;
+      @extend .flex-container;
     }
   }
 }

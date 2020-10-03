@@ -1,7 +1,7 @@
+@import '../../../styles.scss';
+
 .board-column {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
+  @extend .flex-column;
 
   flex-basis: 0; // Forces all columns to be the same size
 

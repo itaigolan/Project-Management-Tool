@@ -1,0 +1,9 @@
+.flex-container {
+  display: flex;
+  flex-grow: 1;
+}
+
+.flex-column {
+	@extend .flex-container;
+	flex-direction: column;
+}
