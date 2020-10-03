@@ -1,0 +1,15 @@
+{
+	"rules": {
+		"font-family-no-duplicate-names": true,
+		"declaration-block-no-duplicate-properties": true,
+		"block-no-empty": true,
+		"comment-no-empty": true,
+		"no-duplicate-at-import-rules": true,
+		"no-duplicate-selectors": true,
+		"no-extra-semicolons": true,
+		"declaration-no-important": true,
+		"number-leading-zero": "always",
+		"number-no-trailing-zeros": true,
+		"string-quotes": "single"
+	}
+}
