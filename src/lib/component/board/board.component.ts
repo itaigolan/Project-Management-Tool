@@ -7,7 +7,7 @@ import { Component, Input, OnInit } from '@angular/core';
 })
 export class BoardComponent implements OnInit {
 
-  @Input() boardName = "";
+  @Input() boardName = '';
 
   constructor() { }
 

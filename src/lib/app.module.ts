@@ -7,7 +7,8 @@ import {
   BoardComponent,
   BoardColumnComponent,
   BoardPageComponent,
-  NavBarComponent
+  NavBarComponent,
+  TaskCardComponent
 } from './component/index';
 
 @NgModule({
@@ -17,6 +18,7 @@ import {
     BoardColumnComponent,
     BoardPageComponent,
     NavBarComponent,
+    TaskCardComponent,
   ],
   imports: [
     AppRoutingModule,
