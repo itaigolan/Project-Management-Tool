@@ -2,12 +2,19 @@ import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 
 import { AppRoutingModule } from './app-routing.module';
-import { AppComponent } from './component/index';
-import { BoardPageComponent, NavBarComponent } from './component/index';
+import {
+  AppComponent,
+  BoardComponent,
+  BoardColumnComponent,
+  BoardPageComponent,
+  NavBarComponent
+} from './component/index';
 
 @NgModule({
   declarations: [
     AppComponent,
+    BoardComponent,
+    BoardColumnComponent,
     BoardPageComponent,
     NavBarComponent,
   ],
