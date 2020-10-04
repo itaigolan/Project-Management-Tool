@@ -1,6 +1,6 @@
 import { Component, Input, OnInit } from '@angular/core';
 
-import { Task } from '../../model/index';
+import { Column } from '../../model/index';
 
 @Component({
 	selector: 'app-board-column',
@@ -9,8 +9,7 @@ import { Task } from '../../model/index';
 })
 export class BoardColumnComponent implements OnInit {
 
-	@Input() columnTitle = '';
-	taskList: Array<Task> = [{description: 'Work', order: 0, state: 'Here'}, {description: 'Working Here', order: 0, state: 'Here'}];
+	@Input() column: Column;
 
 	constructor() { }
 

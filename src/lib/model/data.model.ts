@@ -3,3 +3,8 @@ export interface Task {
 	order: number;
 	state: string;
 }
+
+export interface Column {
+	name: string;
+	taskList: Array<Task>;
+}

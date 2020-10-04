@@ -1,9 +1,9 @@
 <div class="board-column">
 	<div class="column-title">
-		{{columnTitle}}
+		{{column?.name}}
 	</div>
 
-	<div class="tasks-container" *ngFor="let task of taskList">
+	<div class="tasks-container" *ngFor="let task of column?.taskList">
 		<app-task-card [task]=task></app-task-card>
 	</div>
 

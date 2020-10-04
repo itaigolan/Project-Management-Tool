@@ -9,7 +9,7 @@
 		<div class="board-columns" *ngFor="let column of columns; index as i">
 
 			<app-board-column [className]="i == 0 ? 'flex-container left-margin-50' : 'flex-container'"
-				columnTitle={{column}}>
+				[column]=column>
 			</app-board-column>
 
 		</div>
