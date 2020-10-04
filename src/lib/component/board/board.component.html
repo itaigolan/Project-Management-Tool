@@ -1,18 +1,18 @@
 <div class="board">
 
-  <div class="board-bar">
-    <p class="board-name">{{boardName}}</p>
-  </div>
+	<div class="board-bar">
+		<p class="board-name">{{boardName}}</p>
+	</div>
 
-  <div class="board-wrapper">
+	<div class="board-wrapper">
 
-    <div class="board-columns">
+		<div class="board-columns" *ngFor="let column of columns; index as i">
 
-      <app-board-column columnTitle="Prioritized" class="flex-container left-margin-50"></app-board-column>
-      <app-board-column columnTitle="Ongoing" class="flex-container"></app-board-column>
-      <app-board-column columnTitle="Done" class="flex-container"></app-board-column>
-      
-    </div>
+			<app-board-column [className]="i == 0 ? 'flex-container left-margin-50' : 'flex-container'"
+				columnTitle={{column}}>
+			</app-board-column>
 
-  </div>
+		</div>
+
+	</div>
 </div>

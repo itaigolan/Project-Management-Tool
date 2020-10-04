@@ -1,5 +1,7 @@
 import { Component, Input, OnInit } from '@angular/core';
 
+import { Task } from '../../model/index';
+
 @Component({
 	selector: 'app-task-card',
 	templateUrl: './task-card.component.html',
@@ -7,7 +9,7 @@ import { Component, Input, OnInit } from '@angular/core';
 })
 export class TaskCardComponent implements OnInit {
 
-	@Input() text = '';
+	@Input() task: Task;
 
 	constructor() { }
 

@@ -8,6 +8,7 @@ import { Component, Input, OnInit } from '@angular/core';
 export class BoardComponent implements OnInit {
 
 	@Input() boardName = '';
+	columns = ['Prioritized', 'Ongoing', 'Done'];
 
 	constructor() { }
 
