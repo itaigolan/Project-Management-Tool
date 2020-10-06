@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { BoardColumnComponent, BoardComponent, TaskCardComponent } from '../../lib/component/index';
+import { BoardComponent, TaskCardComponent } from '../../lib/component/index';
 
 describe('BoardComponent', () => {
 	let component: BoardComponent;
@@ -8,7 +8,7 @@ describe('BoardComponent', () => {
 
 	beforeEach(async () => {
 		await TestBed.configureTestingModule({
-			declarations: [ BoardColumnComponent, BoardComponent, TaskCardComponent ]
+			declarations: [ BoardComponent, TaskCardComponent ]
 		})
 		.compileComponents();
 	});

@@ -1,10 +1,10 @@
+import { DragDropModule } from '@angular/cdk/drag-drop';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import {
 	AppComponent,
-	BoardColumnComponent,
 	BoardComponent,
 	BoardPageComponent,
 	NavBarComponent,
@@ -15,7 +15,6 @@ import {
 	declarations: [
 		AppComponent,
 		BoardComponent,
-		BoardColumnComponent,
 		BoardPageComponent,
 		NavBarComponent,
 		TaskCardComponent,
@@ -23,6 +22,7 @@ import {
 	imports: [
 		AppRoutingModule,
 		BrowserModule,
+		DragDropModule,
 	],
 	providers: [],
 	bootstrap: [AppComponent]

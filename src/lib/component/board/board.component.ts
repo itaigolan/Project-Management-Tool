@@ -1,4 +1,7 @@
+import { CdkDragDrop, moveItemInArray, transferArrayItem } from '@angular/cdk/drag-drop';
 import { Component, Input, OnInit } from '@angular/core';
+
+import { Board } from '../../model';
 
 @Component({
 	selector: 'app-board',
@@ -7,16 +10,22 @@ import { Component, Input, OnInit } from '@angular/core';
 })
 export class BoardComponent implements OnInit {
 
-	@Input() boardName = '';
-	columns = [
-		{ name: 'Prioritized', taskList: [{ description: 'Work', order: 0, state: 'Here' }] },
-		{ name: 'Ongoing', taskList: [{ description: 'Test', order: 0, state: 'Here' }] },
-		{ name: 'Done', taskList: [] }
-	];
+	@Input() board: Board;
 
 	constructor() { }
 
 	ngOnInit(): void {
+	}
+
+	taskDropped(event: CdkDragDrop<string[]>): void {
+		if (event.previousContainer === event.container) {
+			moveItemInArray(event.container.data, event.previousIndex, event.currentIndex);
+		} else {
+			transferArrayItem(event.previousContainer.data,
+				event.container.data,
+				event.previousIndex,
+				event.currentIndex);
+		}
 	}
 
 }

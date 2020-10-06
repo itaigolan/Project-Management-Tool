@@ -1,29 +1,60 @@
 @import '../../../styles.scss';
 
 .board {
-  @extend .flex-column;
+	@extend .flex-column;
 
-  // Override automatic minimum size
-  min-width: 0;
-  min-height: 0;
+	// Override automatic minimum size
+	min-width: 0;
+	min-height: 0;
 
-  .board-bar {
-    background: rgba(gray, 0.5);
-    padding: 8px 15px;
+	.board-bar {
+		background: rgba(gray, 0.5);
+		padding: 8px 15px;
 
-    .board-name {
-      font-size: 20px;
-      font-weight: bold;
-      color: white;
-    }
-  }
+		.board-name {
+			font-size: 20px;
+			font-weight: bold;
+			color: white;
+		}
+	}
 
-  .board-wrapper {
-    @extend .flex-container;
-    overflow-x: auto;
+	.board-wrapper {
+		@extend .flex-container;
+		overflow-x: auto;
 
-    .board-columns {
-      @extend .flex-container;
-    }
-  }
+		.board-columns {
+			@extend .flex-container;
+
+			.board-column {
+				@extend .flex-column;
+
+				flex-basis: 0; // Forces all columns to be the same size
+
+				min-width: 300px;
+				margin: 50px;
+				padding: 25px;
+
+				border-radius: 4px;
+
+				background: rgba(white, 0.5);
+
+				&:not(:first-child) {
+					margin-left: 0;
+				}
+
+				.column-title {
+					font-size: 20px;
+					font-weight: 600;
+					font-family: 'Lato', sans-serif;
+					text-transform: uppercase;
+					margin-bottom: 20px;
+				}
+			}
+		}
+	}
+}
+
+.tasks-container {
+	flex-grow: 1;
+	overflow-y: auto;
 }

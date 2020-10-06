@@ -1,16 +1,25 @@
 <div class="board">
 
 	<div class="board-bar">
-		<p class="board-name">{{boardName}}</p>
+		<p class="board-name">{{board?.name}}</p>
 	</div>
 
 	<div class="board-wrapper">
 
-		<div class="board-columns" *ngFor="let column of columns; index as i">
+		<div class="board-columns" cdkDropListGroup>
+			<div class="board-column" *ngFor="let column of board?.columns">
 
-			<app-board-column [className]="i == 0 ? 'flex-container left-margin-50' : 'flex-container'"
-				[column]=column>
-			</app-board-column>
+				<div class="column-title">
+					{{ column?.name }}
+				</div>
+
+				<div class="tasks-container"
+					cdkDropList
+					[cdkDropListData]="column?.taskList"
+					(cdkDropListDropped)="taskDropped($event)">
+					<app-task-card *ngFor="let task of column?.taskList" [task]=task></app-task-card>
+				</div>
+			</div>
 
 		</div>
 

@@ -1,7 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import {
-	BoardColumnComponent,
 	BoardComponent,
 	BoardPageComponent,
 	NavBarComponent,
@@ -15,7 +14,6 @@ describe('BoardPageComponent', () => {
 	beforeEach(async () => {
 		await TestBed.configureTestingModule({
 			declarations: [
-				BoardColumnComponent,
 				BoardComponent,
 				BoardPageComponent,
 				NavBarComponent,
