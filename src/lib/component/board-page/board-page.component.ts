@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 
+import { BoardMock } from '../../mocks/index';
 import { Board } from '../../model/index';
 
 @Component({
@@ -9,14 +10,7 @@ import { Board } from '../../model/index';
 })
 export class BoardPageComponent implements OnInit {
 
-	board: Board = {
-		name: 'Project Board',
-		columns: [
-			{ name: 'Prioritized', taskList: [{ description: 'Work', order: 0, state: 'Here' }, { description: 'Walk', order: 0, state: 'Here' }] },
-			{ name: 'Ongoing', taskList: [{ description: 'Test', order: 0, state: 'Here' }] },
-			{ name: 'Done', taskList: [] }
-		]
-	};
+	public board: Board = BoardMock;
 
 	constructor() { }
 
