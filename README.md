@@ -14,7 +14,6 @@ The application currently uses mock data.
 
 - Angular
 - TypeScript
-- NgRx
 - PrimeNG
 - Bulma
 
